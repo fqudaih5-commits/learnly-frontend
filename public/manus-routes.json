@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "path": "/", "title": "Learnly | تعلّم بوضوح" },
+    { "path": "/courses.html", "title": "الدورات | Learnly" },
+    { "path": "/course.html", "title": "تفاصيل الدورة | Learnly" },
+    { "path": "/enroll.html", "title": "التسجيل | Learnly" }
+  ]
+}
